@@ -32,3 +32,9 @@ doesn't need to be.
 
 `claims/` is live — ArgoCD reconciles it into the cluster. `infra/` is checked
 and reviewed but nothing runs `terraform apply`.
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+More platform engineering tools and help: [efekaya.io](https://efekaya.io).
